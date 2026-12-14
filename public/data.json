@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Gaming Pro",
+    "precio": 1200,
+    "categoria": "Electrónica",
+    "imagen": "💻",
+    "descripcion": "Experimenta el máximo rendimiento con este portátil. Cuenta con procesador de última generación, 16GB de RAM y tarjeta gráfica dedicada para jugar a 120fps sin problemas."
+  },
+  {
+    "id": 2,
+    "nombre": "Libro de JavaScript Avanzado",
+    "precio": 35,
+    "categoria": "Libros",
+    "imagen": "📘",
+    "descripcion": "Domina el DOM, las promesas y la programación orientada a objetos con esta guía definitiva para desarrolladores web modernos."
+  },
+  {
+    "id": 3,
+    "nombre": "Auriculares Inalámbricos",
+    "precio": 50,
+    "categoria": "Electrónica",
+    "imagen": "🎧",
+    "descripcion": "Cancelación de ruido activa, batería de 24 horas de duración y sonido envolvente de alta fidelidad. Perfectos para trabajar o viajar."
+  },
+  {
+    "id": 4,
+    "nombre": "Camiseta Programador",
+    "precio": 25,
+    "categoria": "Ropa",
+    "imagen": "👕",
+    "descripcion": "Camiseta de algodón 100% transpirable con el texto 'It works on my machine'. Ideal para los días largos de código."
+  },
+  {
+    "id": 5,
+    "nombre": "Monitor 4K 27 pulgadas",
+    "precio": 350,
+    "categoria": "Electrónica",
+    "imagen": "🖥️",
+    "descripcion": "Resolución 4K UHD, panel IPS, 60Hz y tiempo de respuesta de 4ms. Ideal para diseño gráfico y edición de video."
+  },
+  {
+    "id": 6,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 120,
+    "categoria": "Electrónica",
+    "imagen": "⌨️",
+    "descripcion": "Switches mecánicos cherry mx, retroiluminación RGB personalizable, construcción duradera para gaming competitivo."
+  },
+  {
+    "id": 7,
+    "nombre": "Ratón Inalámbrico Gamer",
+    "precio": 60,
+    "categoria": "Electrónica",
+    "imagen": "🖱️",
+    "descripcion": "Sensor óptico de 16000 DPI ajustable, 8 botones programables, batería de 40 horas."
+  },
+  {
+    "id": 8,
+    "nombre": "Webcam Full HD 1080p",
+    "precio": 80,
+    "categoria": "Electrónica",
+    "imagen": "📹",
+    "descripcion": "Micrófono integrado, auto-enfoque, corrección de luz automática. Perfecta para videollamadas y streaming."
+  },
+  {
+    "id": 9,
+    "nombre": "Cable HDMI Premium",
+    "precio": 15,
+    "categoria": "Accesorios",
+    "imagen": "🔌",
+    "descripcion": "Cable HDMI 2.1 de 2 metros, certificado, soporta 4K 120Hz y 8K 60Hz."
+  },
+  {
+    "id": 10,
+    "nombre": "Soporte de Laptop Ajustable",
+    "precio": 30,
+    "categoria": "Accesorios",
+    "imagen": "🪑",
+    "descripcion": "Aluminio resistente, altura ajustable, compatible con laptops de 10 a 17 pulgadas."
+  },
+  {
+    "id": 11,
+    "nombre": "Funda Protectora para Laptop 15.6",
+    "precio": 25,
+    "categoria": "Accesorios",
+    "imagen": "🎒",
+    "descripcion": "Neopreno acolchado, compartimentos internos, resistente al agua y a golpes."
+  },
+  {
+    "id": 12,
+    "nombre": "Hub USB tipo C",
+    "precio": 45,
+    "categoria": "Accesorios",
+    "imagen": "🔗",
+    "descripcion": "7 puertos incluidos: HDMI, USB 3.0, SD Card Reader y entrada de carga rápida."
+  },
+  {
+    "id": 13,
+    "nombre": "Lámpara LED de Escritorio",
+    "precio": 40,
+    "categoria": "Iluminación",
+    "imagen": "💡",
+    "descripcion": "Luz ajustable, sin parpadeos, recargable por USB, control táctil de brillo."
+  },
+  {
+    "id": 14,
+    "nombre": "Ventilador de Torre USB",
+    "precio": 35,
+    "categoria": "Electrónica",
+    "imagen": "🌀",
+    "descripcion": "3 velocidades ajustables, bajo ruido, perfecta para enfriar espacios pequeños."
+  },
+  {
+    "id": 15,
+    "nombre": "Cargador Rápido Multi-Puerto",
+    "precio": 55,
+    "categoria": "Accesorios",
+    "imagen": "⚡",
+    "descripcion": "4 puertos simultáneamente, carga rápida 65W, compatible con todos los dispositivos."
+  },
+  {
+    "id": 16,
+    "nombre": "Powerbank 20000mAh",
+    "precio": 50,
+    "categoria": "Accesorios",
+    "imagen": "🔋",
+    "descripcion": "Carga rápida, pantalla LED, compatible con carga inalámbrica, pesos ligero."
+  },
+  {
+    "id": 17,
+    "nombre": "Tarjeta SD 256GB",
+    "precio": 70,
+    "categoria": "Almacenamiento",
+    "imagen": "💾",
+    "descripcion": "Velocidad de lectura hasta 190MB/s, ideal para cámaras y drones profesionales."
+  },
+  {
+    "id": 18,
+    "nombre": "SSD externo 1TB",
+    "precio": 120,
+    "categoria": "Almacenamiento",
+    "imagen": "🗄️",
+    "descripcion": "USB 3.1 Gen 2, velocidad de transferencia hasta 550MB/s, resistente a impactos."
+  },
+  {
+    "id": 19,
+    "nombre": "Cable USB-C a Lightning",
+    "precio": 20,
+    "categoria": "Accesorios",
+    "imagen": "🔌",
+    "descripcion": "Original certificado, carga rápida y transferencia de datos simultánea."
+  },
+  {
+    "id": 20,
+    "nombre": "Adaptador HDMI a VGA",
+    "precio": 18,
+    "categoria": "Accesorios",
+    "imagen": "🔄",
+    "descripcion": "Permitir conectar cualquier dispositivo HDMI a una pantalla VGA antigua."
+  },
+  {
+    "id": 21,
+    "nombre": "Micrófono Condensador USB",
+    "precio": 85,
+    "categoria": "Audio",
+    "imagen": "🎤",
+    "descripcion": "Recepción cardioide, frecuencia 50Hz-20kHz, ideal para podcast y grabaciones profesionales."
+  },
+  {
+    "id": 22,
+    "nombre": "Ecualizador de Audio de Escritorio",
+    "precio": 65,
+    "categoria": "Audio",
+    "imagen": "🎚️",
+    "descripcion": "10 bandas ajustables, interfaz USB, Perfect para productores de música."
+  },
+  {
+    "id": 23,
+    "nombre": "Pantalla Verde Portátil",
+    "precio": 80,
+    "categoria": "Fotografía",
+    "imagen": "📸",
+    "descripcion": "Tela de poliéster resistente, marco plegable, ideal para streaming y contenido digital."
+  },
+  {
+    "id": 24,
+    "nombre": "Tripié para Cámara Profesional",
+    "precio": 75,
+    "categoria": "Fotografía",
+    "imagen": "📷",
+    "descripcion": "Aluminio ajustable hasta 180cm, cabezal de rotación de 360 grados, carga máxima 5kg."
+  },
+  {
+    "id": 25,
+    "nombre": "Anillo de Luz LED 10 pulgadas",
+    "precio": 40,
+    "categoria": "Fotografía",
+    "imagen": "💫",
+    "descripcion": "Control de temperatura de color, 3 modos de luz, ideal para maquillaje y streaming."
+  },
+  {
+    "id": 26,
+    "nombre": "Mousepad Gaming Grande",
+    "precio": 35,
+    "categoria": "Accesorios",
+    "imagen": "🖱️",
+    "descripcion": "120x60cm, tela resistente, bordes reforzados, base antideslizante."
+  },
+  {
+    "id": 27,
+    "nombre": "Escritorio Gamer Ajustable",
+    "precio": 250,
+    "categoria": "Muebles",
+    "imagen": "🪑",
+    "descripcion": "Altura ajustable, tablero de 140x70cm, estructura de acero reforzado."
+  },
+  {
+    "id": 28,
+    "nombre": "Silla Ergonómica de Oficina",
+    "precio": 180,
+    "categoria": "Muebles",
+    "imagen": "🪑",
+    "descripcion": "Respaldo ajustable, reposabrazos, soporte lumbar para largas jornadas de trabajo."
+  },
+  {
+    "id": 29,
+    "nombre": "Organizador de Cables",
+    "precio": 12,
+    "categoria": "Accesorios",
+    "imagen": "🔗",
+    "descripcion": "Silicona reutilizable, colores variados, perfecto para mantener el orden en el escritorio."
+  },
+  {
+    "id": 30,
+    "nombre": "Bandeja para Teclado Retráctil",
+    "precio": 45,
+    "categoria": "Accesorios",
+    "imagen": "⌨️",
+    "descripcion": "Metal resistente, soporte para muñeca incluido, ajustable en altura y ángulo."
+  },
+  {
+    "id": 31,
+    "nombre": "Reposa Pies Ergonómico",
+    "precio": 35,
+    "categoria": "Accesorios",
+    "imagen": "🦶",
+    "descripcion": "Superficie texturizada, angulo ajustable, alivia la tensión en las piernas."
+  },
+  {
+    "id": 32,
+    "nombre": "Funda de Teclado Mecánico",
+    "precio": 20,
+    "categoria": "Accesorios",
+    "imagen": "⌨️",
+    "descripcion": "Compatible con teclados estándar, protección contra polvo y derrames."
+  },
+  {
+    "id": 33,
+    "nombre": "Protector de Pantalla 27 pulgadas",
+    "precio": 22,
+    "categoria": "Accesorios",
+    "imagen": "🛡️",
+    "descripcion": "Filtro azul anti-fatiga, reducción de reflejos, fácil de instalar."
+  },
+  {
+    "id": 34,
+    "nombre": "Ventilador de Aire Comprimido",
+    "precio": 15,
+    "categoria": "Limpieza",
+    "imagen": "💨",
+    "descripcion": "Limpieza profesional en seco, potencia ajustable, ideal para electrónica."
+  },
+  {
+    "id": 35,
+    "nombre": "Kit de Destornilladores de Precisión",
+    "precio": 25,
+    "categoria": "Herramientas",
+    "imagen": "🪛",
+    "descripcion": "20 puntas intercambiables, material magnético, estuche de almacenamiento incluido."
+  },
+  {
+    "id": 36,
+    "nombre": "Pasta Térmica para CPU",
+    "precio": 18,
+    "categoria": "Hardware",
+    "imagen": "🌡️",
+    "descripcion": "Máxima conductividad térmica, aplicación sencilla, duración 5 años."
+  },
+  {
+    "id": 37,
+    "nombre": "Ventilador de CPU Torre",
+    "precio": 55,
+    "categoria": "Hardware",
+    "imagen": "❄️",
+    "descripcion": "Para procesadores de alta generación, instalación universal, bajo ruido."
+  },
+  {
+    "id": 38,
+    "nombre": "Batería Recargable AAA",
+    "precio": 15,
+    "categoria": "Accesorios",
+    "imagen": "🔋",
+    "descripcion": "Pack de 4 unidades, 1000 ciclos de carga, capacidad 1100mAh."
+  },
+  {
+    "id": 39,
+    "nombre": "Caja de Almacenamiento de Tornillos",
+    "precio": 10,
+    "categoria": "Herramientas",
+    "imagen": "🔩",
+    "descripcion": "Compartimentos ajustables, cierre seguro, ideal para pequeños componentes."
+  },
+  {
+    "id": 40,
+    "nombre": "Bolsa de Viaje Impermeable",
+    "precio": 50,
+    "categoria": "Accesorios",
+    "imagen": "🎒",
+    "descripcion": "Material PU resistente, compartimentos múltiples, capacidad 30L."
+  },
+  {
+    "id": 41,
+    "nombre": "Libro: Clean Code",
+    "precio": 45,
+    "categoria": "Libros",
+    "imagen": "📗",
+    "descripcion": "Aprende a escribir código limpio y profesional con esta obra maestra de Robert Martin."
+  },
+  {
+    "id": 42,
+    "nombre": "Libro: Design Patterns",
+    "precio": 55,
+    "categoria": "Libros",
+    "imagen": "📕",
+    "descripcion": "Patrones de diseño esenciales para arquitectura de software escalable."
+  },
+  {
+    "id": 43,
+    "nombre": "Libro: The Pragmatic Programmer",
+    "precio": 50,
+    "categoria": "Libros",
+    "imagen": "📙",
+    "descripcion": "Consejos prácticos y técnicas de programación para profesionales experimentados."
+  },
+  {
+    "id": 44,
+    "nombre": "Pack de Calcomanías Programador",
+    "precio": 12,
+    "categoria": "Ropa",
+    "imagen": "🎫",
+    "descripcion": "30 diseños únicos, resistentes al agua, para laptop, botella o casco."
+  },
+  {
+    "id": 45,
+    "nombre": "Gorro Ajustable Código Binario",
+    "precio": 18,
+    "categoria": "Ropa",
+    "imagen": "🧢",
+    "descripcion": "100% algodón, ajuste universal, diseño minimalista de programador."
+  },
+  {
+    "id": 46,
+    "nombre": "Taza Térmica Programador",
+    "precio": 14,
+    "categoria": "Hogar",
+    "imagen": "☕",
+    "descripcion": "Aislamiento doble, mantiene bebida caliente 8 horas, apta para lavavajillas."
+  },
+  {
+    "id": 47,
+    "nombre": "Poster Arte Código ASCII",
+    "precio": 20,
+    "categoria": "Decoración",
+    "imagen": "🖼️",
+    "descripcion": "Impresión de calidad, marco no incluido, dimensión 50x70cm."
+  },
+  {
+    "id": 48,
+    "nombre": "Reloj Digital de Pared LED",
+    "precio": 28,
+    "categoria": "Decoración",
+    "imagen": "⏰",
+    "descripcion": "3 colores ajustables, temperatura integrada, montaje fácil."
+  },
+  {
+    "id": 49,
+    "nombre": "Alfombrilla de Ratón Calefactable",
+    "precio": 38,
+    "categoria": "Accesorios",
+    "imagen": "🖱️",
+    "descripcion": "Calefacción integrada por USB, tamaño grande, superficie suave."
+  },
+  {
+    "id": 50,
+    "nombre": "Estabilizador de Tensión 2000W",
+    "precio": 90,
+    "categoria": "Electrónica",
+    "imagen": "⚙️",
+    "descripcion": "Protección contra picos de voltaje, perfecta para equipos costosos."
+  },
+  {
+    "id": 51,
+    "nombre": "Cable de Red Ethernet 10 metros",
+    "precio": 16,
+    "categoria": "Accesorios",
+    "imagen": "🔌",
+    "descripcion": "Cat6A, velocidad 10Gbps, blindaje RJ45, perfecto para gaming."
+  },
+  {
+    "id": 52,
+    "nombre": "Router WiFi 6 Gigabit",
+    "precio": 140,
+    "categoria": "Electrónica",
+    "imagen": "📡",
+    "descripcion": "Velocidad hasta 2.4Gbps, cobertura 200m², 4 antenas externas."
+  },
+  {
+    "id": 53,
+    "nombre": "Adaptador Wifi USB 6E",
+    "precio": 65,
+    "categoria": "Electrónica",
+    "imagen": "📡",
+    "descripcion": "Última tecnología WiFi, velocidad ultra rápida, compatible con todos los SO."
+  },
+  {
+    "id": 54,
+    "nombre": "Botella Reutilizable Acero Inoxidable",
+    "precio": 22,
+    "categoria": "Accesorios",
+    "imagen": "🧋",
+    "descripcion": "Aislamiento de vacío, mantiene frío 24h, ideal para oficina."
+  },
+  {
+    "id": 55,
+    "nombre": "Difusor Ultrasónico de Aromas",
+    "precio": 32,
+    "categoria": "Hogar",
+    "imagen": "🌿",
+    "descripcion": "LED ajustable, difusión silenciosa, ideal para ambiente de trabajo concentrado."
+  }
+]
